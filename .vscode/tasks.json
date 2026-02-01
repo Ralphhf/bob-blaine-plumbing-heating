@@ -1,0 +1,23 @@
+﻿{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Claude CLI - Generate Website",
+            "type": "shell",
+            "command": "claude",
+            "args": ["I need you to generate a complete Next.js website. First, read the prompt file at 'C:\Users\ralph\Projects\generated-websites\bob-blaine-plumbing-heating-20260131-184232\bob-blaine-plumbing-heating-data\CLAUDE_PROMPT.md' and the business data files in 'C:\Users\ralph\Projects\generated-websites\bob-blaine-plumbing-heating-20260131-184232\bob-blaine-plumbing-heating-data' (business-info.json, testimonials.json, portfolio.json). Then create the website in this current directory. Start by initializing the Next.js project and then build all the components and pages as specified in the prompt."],
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": true,
+                "panel": "new",
+                "showReuseMessage": false,
+                "clear": true
+            },
+            "runOptions": {
+                "runOn": "folderOpen"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
